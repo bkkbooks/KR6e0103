@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6e0103/X/v1
+canonical_location: https://kanripo.org/bkk/KR6e0103/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 註華嚴法界觀科文
+  identifiers:
+    krp: KR6e0103
+    cbeta: X58n1007
+    cbeta_old_id: X58n1007
+    authorityid: CA0001361
+    json_key: X1007
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X58/X58n1007.xml
+    old_id: X58n1007
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6e0103_000-X.yaml, hash: 'sha256:6a3442808eb3b56084a10a7105dcc13ca8bd805509adff05514c838e3cf95da4'}
+  - {seq: 1, filename: KR6e0103_001-X.yaml, hash: 'sha256:4b70fb4e1ee7ed5df490cffb983165b3835424d0abfdd603e10136de91649ff8'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6e0103_000-X.markers.yaml, hash: 'sha256:73d004c5d43cc6fbfe224195386251b66b24863c303ccb0986f0f2dc7ec36748'}
+  - {seq: 1, role: markers, filename: assets/KR6e0103_001-X.markers.yaml, hash: 'sha256:6dc2ea056ca8c5c31dd8ba0786d1acd8e689f45e4f7755a8739d269041d3896f'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6e0103_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 4084
+  label: 註華嚴法界觀科文
+  type: juan
+  level: 1
+hash: sha256:f792a6100dc04c07bed33be78eb3fe2ede07a6c6cb2da5da4bc5cf8eb453a976

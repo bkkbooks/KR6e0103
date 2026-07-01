@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6e0103/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 註華嚴法界觀科文
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X58/X58n1007.xml
+    old_id: X58n1007
+hash: sha256:6a3442808eb3b56084a10a7105dcc13ca8bd805509adff05514c838e3cf95da4
