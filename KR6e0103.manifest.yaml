@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6e0103_000.yaml, hash: 'sha256:6a3442808eb3b56084a10a7105dcc13ca8bd805509adff05514c838e3cf95da4'}
-  - {seq: 1, filename: KR6e0103_001.yaml, hash: 'sha256:a5353dc3c403d8e0b365b6f4decdb298ccbe7905ae8a09d58905cef94adbb114'}
+  - {seq: 1, filename: KR6e0103_001.yaml, hash: 'sha256:4b70fb4e1ee7ed5df490cffb983165b3835424d0abfdd603e10136de91649ff8'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6e0103_001.markers.yaml, hash: 'sha256:1b3731987b70bd0bdcf37f1c66139cb42425798a774a4362c0d6febbc006163a'}
+  - {seq: 0, role: markers, filename: assets/KR6e0103_000.markers.yaml, hash: 'sha256:81e34e4f5e4a25dcdf5e5ae6e4b6e372e2233182dad566c82930b45a4d26156d'}
+  - {seq: 1, role: markers, filename: assets/KR6e0103_001.markers.yaml, hash: 'sha256:b1ce2db79e216d6ae30dd42608978d650f53055b0d59bc95b2b6fd5422ea65c1'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +37,4 @@ table_of_contents:
   label: 註華嚴法界觀科文
   type: juan
   level: 1
-hash: sha256:7559cb881b61cec4cc537ccac376b338d2cc9d021fd78d7e11f33d664602a009
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:9a2674fed3164af753f33e8806d21922a21a28e4e46c25478f0b3eb060cdb85f
